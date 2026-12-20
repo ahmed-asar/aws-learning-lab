@@ -1,46 +1,61 @@
 # AWS Learning Lab ☁️
 
-> A hands-on AWS practice repo focused on DevOps, SRE, Infrastructure as Code, and cloud operations.
+A hands-on AWS practice repo built like an engineer would actually maintain it: infrastructure as code, CI checks, observability, security guardrails, and a small production-style workload.
 
-## Why this repo exists
+## What this repo demonstrates
 
-This repository is designed as a practical learning record, but it is also structured like real engineering work:
+- AWS architecture thinking
+- Terraform-based infrastructure delivery
+- least-privilege IAM design
+- VPC networking and traffic flow
+- GitHub Actions automation
+- logging, metrics, and alerting habits
+- rollback, failure handling, and operational notes
 
-- clear lab progression
-- security and networking fundamentals
-- Terraform-based infrastructure thinking
-- automation and deployment workflows
-- observability and incident response habits
-- a capstone project that ties the pieces together
+## Why it matters
+
+This repo is intentionally shaped around the AWS Well-Architected approach, which focuses on operational excellence, security, reliability, performance efficiency, cost optimization, and sustainability. citeturn567045search1turn567045search9
+
+## Repository structure
+
+```text
+.
+├── .github/workflows/
+├── diagrams/
+├── docs/
+├── labs/
+├── projects/
+├── scripts/
+└── terraform/
+```
 
 ## What is inside
 
-- `labs/` — guided labs with goals, deliverables, and validation criteria
-- `notes/` — concise engineering notes and decision records
-- `diagrams/` — architecture and traffic-flow sketches
-- `scripts/` — automation helpers and validation scripts
-- `terraform/` — IaC experiments and reusable building blocks
-- `projects/` — portfolio-style projects that combine the labs
+### 1) Foundation
+Core AWS account and environment assumptions, remote state, naming, tagging, and bootstrap notes.
 
-## Lab roadmap
+### 2) Networking
+A production-style VPC layout with public and private subnets, routing, NAT, and security groups.
 
-1. Cloud foundations
-2. IAM and security baseline
-3. VPC networking and traffic flow
-4. Terraform infrastructure as code
-5. CI/CD and observability
+### 3) Identity and security
+IAM baseline, least-privilege patterns, MFA guidance, and access-separation notes.
 
-## Portfolio angle
+### 4) Delivery
+A CI pipeline that validates Terraform, checks shell scripts, and packages deployment artifacts.
 
-The repo is intentionally written to support interview conversations around:
+### 5) Observability
+Logging and monitoring conventions, alert examples, and incident triage notes.
 
-- AWS core services
-- least privilege and secure access design
-- networking and subnet layout
-- infrastructure as code
-- delivery pipelines
-- monitoring, logging, and rollback thinking
-- production-style troubleshooting
+### 6) Capstone project
+A small but realistic AWS workload that ties the pieces together and can be explained in interviews.
+
+## How to use this repo
+
+1. Read the design notes first.
+2. Review the Terraform modules and root configurations.
+3. Run validation locally before any apply.
+4. Deploy the capstone into a sandbox account.
+5. Keep notes on what failed, what changed, and why.
 
 ## Tech stack
 
@@ -52,6 +67,17 @@ The repo is intentionally written to support interview conversations around:
 - Python
 - Docker
 
-## Learning philosophy
+## CV framing
 
-Build something small, explain every design choice, and keep the repo clean enough that another engineer could continue the work without guessing.
+Use this repo to discuss:
+
+- infrastructure delivery and change control
+- secure cloud foundations
+- network segmentation
+- automation and repeatability
+- incident response and troubleshooting
+- practical trade-offs rather than theory only
+
+## Rule
+
+Nothing here should read like a random tutorial dump. Every file should either deploy something, validate something, or explain an engineering decision that matters in production.
