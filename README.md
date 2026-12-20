@@ -1,61 +1,57 @@
 # AWS Learning Lab ☁️
 
-> My hands-on journey to mastering AWS from a DevOps & SRE perspective.
+> A hands-on AWS practice repo focused on DevOps, SRE, Infrastructure as Code, and cloud operations.
 
-## 🎯 Objectives
+## Why this repo exists
 
-- Learn AWS through practical experience
-- Build production-inspired cloud architectures
-- Practice Infrastructure as Code with Terraform
-- Automate cloud operations using the AWS CLI and Python
-- Prepare for AWS certifications and technical interviews
-- Document everything learned along the way
+This repository is designed as a practical learning record, but it is also structured like real engineering work:
 
-## 📁 Repository Structure
+- clear lab progression
+- security and networking fundamentals
+- Terraform-based infrastructure thinking
+- automation and deployment workflows
+- observability and incident response habits
+- a capstone project that ties the pieces together
 
-```
-.
-├── diagrams/
-├── labs/
-├── notes/
-├── projects/
-├── scripts/
-└── terraform/
-```
+## What is inside
 
-## 🗺️ Learning Roadmap
+- `labs/` — guided labs with goals, deliverables, and validation criteria
+- `notes/` — concise engineering notes and decision records
+- `diagrams/` — architecture and traffic-flow sketches
+- `scripts/` — automation helpers and validation scripts
+- `terraform/` — IaC experiments and reusable building blocks
+- `projects/` — portfolio-style projects that combine the labs
 
-- [ ] Cloud Fundamentals
-- [ ] IAM
-- [ ] EC2
-- [ ] S3
-- [ ] VPC
-- [ ] Route 53
-- [ ] Elastic Load Balancing
-- [ ] Auto Scaling
-- [ ] RDS
-- [ ] ECR
-- [ ] ECS
-- [ ] CloudWatch
-- [ ] Infrastructure as Code (Terraform)
-- [ ] CI/CD on AWS
-- [ ] Monitoring & Logging
-- [ ] Production Project
+## Lab roadmap
 
-## 🛠️ Technologies
+1. Cloud foundations
+2. IAM and security baseline
+3. VPC networking and traffic flow
+4. Terraform infrastructure as code
+5. CI/CD and observability
+
+## Portfolio angle
+
+The repo is intentionally written to support interview conversations around:
+
+- AWS core services
+- least privilege and secure access design
+- networking and subnet layout
+- infrastructure as code
+- delivery pipelines
+- monitoring, logging, and rollback thinking
+- production-style troubleshooting
+
+## Tech stack
 
 - AWS
 - Terraform
-- Git
 - GitHub Actions
-- Docker
-- Kubernetes
 - Linux
 - Bash
 - Python
+- Docker
 
----
+## Learning philosophy
 
-**Learning Philosophy**
-
-> Learn by building, breaking, fixing, and documenting—not by memorizing.
+Build something small, explain every design choice, and keep the repo clean enough that another engineer could continue the work without guessing.
